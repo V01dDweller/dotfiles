@@ -599,4 +599,7 @@ augroup RltvNmbrFiles
   autocmd BufRead,BufNewFile *.md,*.txt setlocal nu cursorcolumn
 augroup END
 
+" Expand bash aliasees
+" set shellcmdflag=-ic
+
 " vim: nospell number nowrap
